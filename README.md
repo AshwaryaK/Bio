@@ -22,6 +22,7 @@ I enjoy turning customer problems into products that create measurable impact.
 - Notion
 - Google Analytics
 - Mixpanel
+- Claude Code
 
 ## 🌱 Currently Learning
 

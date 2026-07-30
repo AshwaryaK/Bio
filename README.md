@@ -29,8 +29,3 @@ I enjoy turning customer problems into products that create measurable impact.
 - LLMs & Prompt Engineering
 - Product Analytics
 - System Design for PMs
-
-## 📫 Connect with me
-
-- LinkedIn: your-link
-- Portfolio: your-website
